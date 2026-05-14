@@ -1,0 +1,14 @@
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\bin\Debug\net8.0\Amoba.exe
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\bin\Debug\net8.0\Amoba.deps.json
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\bin\Debug\net8.0\Amoba.runtimeconfig.json
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\bin\Debug\net8.0\Amoba.dll
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\bin\Debug\net8.0\Amoba.pdb
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.AssemblyInfoInputs.cache
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.AssemblyInfo.cs
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.csproj.CoreCompileInputs.cache
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.dll
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\refint\Amoba.dll
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.pdb
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\Amoba.genruntimeconfig.cache
+D:\Mechwart\C# 11\amoba-C#\Amoba\Amoba\obj\Debug\net8.0\ref\Amoba.dll
